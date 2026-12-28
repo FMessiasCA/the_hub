@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="auto" data-resolved-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6fb">
+  <meta name="description" content="AllForOne — seu dia em um só lugar.">
+  <title>AllForOne — Início</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('afo.theme') || 'auto';
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const resolved = saved === 'auto' ? (prefersDark ? 'dark' : 'light') : saved;
+        document.documentElement.dataset.theme = saved;
+        document.documentElement.dataset.resolvedTheme = resolved;
+        document.documentElement.style.colorScheme = resolved;
+      } catch (_) {
+        document.documentElement.dataset.theme = 'auto';
+        document.documentElement.dataset.resolvedTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+      <a class="brand" id="brandHome" href="#inicio" aria-label="AllForOne — Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 4.5 27 10.7v10.6L16 27.5 5 21.3V10.7L16 4.5Z" stroke="currentColor" stroke-width="1.8"/><path d="m10.5 19.8 5.5-11 5.5 11M12.6 15.7h6.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong>AllForOne</strong><small>seu espaço pessoal</small></span>
+      </a>
+
+      <div class="sidebar-label">ESPAÇO</div>
+      <nav class="primary-nav">
+        <a class="nav-link active" href="#inicio" data-nav="inicio" aria-current="page">
+          <span class="nav-icon violet"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></span><span class="nav-text">Início</span><span class="active-dot"></span>
+        </a>
+        <a class="nav-link" href="#links" data-nav="links" title="Meus links">
+          <span class="nav-icon blue"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></svg></span><span class="nav-text">Meus links</span><span class="active-dot"></span>
+        </a>
+        <a class="nav-link" href="#fe" data-nav="fe">
+          <span class="nav-icon amber"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 8v5a5 5 0 0 0 10 0V8M5 21h14"/></svg></span><span class="nav-text">Fé e Bíblia</span>
+        </a>
+        <a class="nav-link" href="#games" data-nav="games">
+          <span class="nav-icon magenta"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.8 5l-1 3.5a2 2 0 0 1-3.3 1l-2.2-2H8.7l-2.2 2a2 2 0 0 1-3.3-1L2.2 13A4 4 0 0 1 6 8Z"/><path d="M7 11v4m-2-2h4m7-1h.01M17 14h.01"/></svg></span><span class="nav-text">Games</span>
+        </a>
+        <a class="nav-link" href="#ias" data-nav="ias">
+          <span class="nav-icon blue"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span class="nav-text">Inteligências artificiais</span>
+        </a>
+        <a class="nav-link" href="#tarefas" data-nav="tarefas">
+          <span class="nav-icon green"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><span class="nav-text">Tarefas</span>
+        </a>
+        <a class="nav-link" href="#filmes" data-nav="filmes">
+          <span class="nav-icon coral"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></svg></span><span class="nav-text">Filmes e séries</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <span class="tip-icon"><svg viewBox="0 0 24 24"><path d="M12 3a7 7 0 0 0-4 12.7c.8.6 1.2 1.4 1.2 2.3h5.6c0-.9.4-1.7 1.2-2.3A7 7 0 0 0 12 3Z"/><path d="M9.5 21h5M10 18h4"/></svg></span>
+          <div><strong>Um dia de cada vez.</strong><p>Seu espaço, no seu ritmo.</p></div>
+        </div>
+        <button class="sidebar-help" id="sidebarHelpButton" type="button" aria-label="Dúvidas e atalhos" title="Dúvidas e atalhos (?)">
+          <span class="help-mark">?</span><span>Dúvidas e atalhos</span><kbd>?</kbd>
+        </button>
+        <button class="sidebar-collapse" id="collapseSidebar" type="button" aria-label="Recolher menu lateral" title="Recolher menu lateral">
+          <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg><span>Recolher menu</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="inicio">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark small" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4.5 27 10.7v10.6L16 27.5 5 21.3V10.7L16 4.5Z" stroke="currentColor" stroke-width="1.8"/><path d="m10.5 19.8 5.5-11 5.5 11M12.6 15.7h6.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>AllForOne</strong></div>
+        <div class="breadcrumb"><span>Seu espaço</span><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg><strong>Início</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box" for="dashboardSearch">
+            <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="dashboardSearch" type="search" placeholder="Buscar neste espaço" autocomplete="off" aria-label="Buscar neste espaço">
+            <kbd>/</kbd>
+          </label>
+          <button class="icon-button help-trigger" id="helpButton" type="button" aria-label="Dúvidas e atalhos" title="Dúvidas e atalhos (?)">?</button>
+          <button class="icon-button" id="customizeButton" type="button" aria-label="Personalizar widgets" title="Personalizar widgets"><svg viewBox="0 0 24 24"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button>
+          <button class="icon-button theme-trigger" id="themeTrigger" type="button" aria-label="Alterar tema" aria-haspopup="radiogroup" aria-expanded="false" title="Alterar tema (T)">
+            <svg class="theme-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          </button>
+          <button class="add-button" id="addButton" type="button"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Adicionar</span></button>
+        </div>
+      </header>
+
+      <section class="dashboard" aria-labelledby="pageTitle">
+        <div class="page-heading">
+          <div><p class="eyebrow" id="greetingEyebrow">SEU DIA COMEÇA AQUI</p><h1 id="pageTitle"><span id="greetingText">Bom dia</span><span class="heading-period">.</span></h1><p class="page-subtitle">Tudo o que importa, em um só lugar.</p></div>
+          <div class="today-pill"><span class="today-dot"></span><span id="todayLabel">Hoje</span></div>
+        </div>
+
+        <div class="widget-grid" id="widgetGrid">
+          <article class="widget-card clock-card" data-widget="clock" data-search="hora relógio data hoje">
+            <div class="clock-main">
+              <div class="card-kicker"><span class="kicker-icon violet-bg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>AGORA</span></div>
+              <div class="clock-value" id="clockValue" aria-label="Hora atual">09:00</div>
+              <div class="clock-date" id="clockDate">Segunda-feira, 28 de dezembro de 2026</div>
+            </div>
+            <div class="clock-aside" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core"><svg viewBox="0 0 48 48"><path d="M24 7v34M7 24h34M12 12l24 24m0-24L12 36"/></svg></div>
+              <span class="timezone-label">SEU TEMPO</span>
+            </div>
+            <button class="card-menu" type="button" data-menu="clock" aria-label="Opções do relógio" title="Opções"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button>
+          </article>
+
+          <article class="widget-card sabbath-card" data-widget="sabbath" data-search="sábado pôr do sol fé descanso">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M12 3v2m0 14v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M3 12h2m14 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg></span><span>FÉ &amp; DESCANSO</span></div><button class="card-menu" type="button" data-menu="sabbath" aria-label="Opções do widget sábado"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></div>
+            <div id="sabbathSummary"><h2>Um tempo para desacelerar.</h2><p class="card-description">Configure sua cidade para acompanhar o pôr do sol e a chegada do sábado.</p><div class="card-footer"><span class="status-soft amber-soft"><span class="status-dot"></span>Local não configurado</span><span class="arrow-link" aria-hidden="true">↗</span></div></div>
+            <button class="text-action sabbath-configure" type="button" data-action="configure-sabbath">Configurar local <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+          </article>
+
+          <article class="widget-card tasks-card" data-widget="tasks" data-search="tarefas pendências produtividade concluir">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon green-bg"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><span>TAREFAS DE HOJE</span></div><button class="card-menu" type="button" data-menu="tasks" aria-label="Opções das tarefas"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></div>
+            <div class="task-empty" id="homeTaskSummary"><div class="progress-ring" aria-label="Nenhuma tarefa concluída"><svg viewBox="0 0 56 56"><circle class="ring-track" cx="28" cy="28" r="23"/><circle class="ring-progress" cx="28" cy="28" r="23"/></svg><span>0%</span></div><div><strong>Um dia de cada vez.</strong><p>Suas tarefas de hoje aparecerão aqui.</p></div></div>
+            <button class="text-action" type="button" data-action="new-task" id="homeAddTask"><span id="homeAddTaskLabel">Nova tarefa</span> <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+          </article>
+
+          <article class="widget-card reading-card" data-widget="reading" data-search="leitura bíblia lição escola sabatina estudo">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M12 6.5C9.5 4.6 6.2 4 3 5v14c3.2-1 6.5-.4 9 1.5m0-14C14.5 4.6 17.8 4 21 5v14c-3.2-1-6.5-.4-9 1.5m0-14v14"/></svg></span><span>LEITURA DO DIA</span></div><button class="card-menu" type="button" data-menu="reading" aria-label="Opções da leitura"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></div>
+            <div class="reading-body" id="readingSummary"><div class="book-mark"><svg viewBox="0 0 32 32"><path d="M16 8v17M7 12h18M10 12v8a6 6 0 0 0 12 0v-8"/></svg></div><div><h2>Alimente sua fé.</h2><p>Configure uma leitura bíblica ou a Lição da Escola Sabatina.</p></div></div>
+            <div class="reading-actions"><button class="text-action" type="button" data-action="configure-reading">Configurar leitura <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button><button class="text-action reading-complete" type="button" id="readingCompleteButton" hidden>Marcar como lida <svg viewBox="0 0 18 18"><path d="m4 9 3 3 7-7"/></svg></button></div>
+          </article>
+
+          <article class="widget-card games-card" data-widget="games" data-search="games jogos gta 6 flow games">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon magenta-bg"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.8 5l-1 3.5a2 2 0 0 1-3.3 1l-2.2-2H8.7l-2.2 2a2 2 0 0 1-3.3-1L2.2 13A4 4 0 0 1 6 8Z"/><path d="M7 11v4m-2-2h4m7-1h.01M17 14h.01"/></svg></span><span>CENTRAL GTA 6</span></div><button class="card-menu" type="button" data-menu="games" aria-label="Opções da central de games"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></div>
+            <div class="games-body"><div><h2>Pronto para explorar?</h2><p>Mapas, novidades e seu progresso anotado.</p></div><div class="game-orb" aria-hidden="true"><span>VI</span></div></div>
+            <button class="text-action" type="button" data-action="open-games">Preparar central <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+          </article>
+
+          <article class="widget-card ai-card" data-widget="ai" data-search="inteligência artificial ia chatgpt gemini claude ferramentas">
+            <div class="ai-intro"><div class="card-kicker"><span class="kicker-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>SUAS IAs</span></div><h2>Ideias melhores começam por aqui.</h2></div>
+            <div class="ai-shortcuts" aria-label="Atalhos de inteligência artificial">
+              <a class="ai-chip chatgpt-chip" href="https://chatgpt.com" data-ai-shortcut="ChatGPT"><span class="ai-symbol">✳</span>ChatGPT</a>
+              <a class="ai-chip gemini-chip" href="https://gemini.google.com" data-ai-shortcut="Gemini"><span class="ai-symbol">✦</span>Gemini</a>
+              <a class="ai-chip claude-chip" href="https://claude.ai" data-ai-shortcut="Claude"><span class="ai-symbol">◈</span>Claude</a>
+              <button class="ai-chip more-chip" type="button" data-action="open-ias">Ver todas <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+            </div>
+            <button class="card-menu" type="button" data-menu="ai" aria-label="Opções das IAs"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button>
+          </article>
+          <article class="widget-card utility-card calendar-card" data-widget="calendar" data-search="calendário mês tarefas datas agenda">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon violet-bg"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><span>MINI CALENDÁRIO</span></div></div>
+            <div class="calendar-header"><button class="mini-icon-button" id="calendarPrev" type="button" aria-label="Mês anterior">‹</button><strong id="calendarMonthLabel">Mês</strong><button class="mini-icon-button" id="calendarNext" type="button" aria-label="Próximo mês">›</button></div>
+            <div class="mini-calendar" id="miniCalendar" aria-label="Calendário mensal"></div>
+          </article>
+          <article class="widget-card utility-card note-card" data-widget="note" data-search="nota rápida anotações ideias lembrete">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span><span>NOTA RÁPIDA</span></div><span class="note-saved" id="noteSavedLabel">Salva neste navegador</span></div>
+            <textarea class="quick-note" id="quickNote" maxlength="2000" rows="5" placeholder="Anote uma ideia, um lembrete ou algo para não esquecer..."></textarea>
+            <div class="utility-card-footer"><span id="noteCharCount">0 / 2.000</span><button class="text-action" type="button" id="clearNoteButton">Limpar nota</button></div>
+          </article>
+          <article class="widget-card utility-card focus-card" data-widget="timer" data-search="timer foco pomodoro concentração descanso">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon blue-bg"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></svg></span><span>TIMER DE FOCO</span></div><span class="focus-mode-label" id="focusModeLabel">Foco</span></div>
+            <div class="focus-time" id="focusTime" aria-live="off">25:00</div>
+            <div class="focus-presets" aria-label="Duração do foco"><button type="button" data-focus-minutes="25" class="active">25 min</button><button type="button" data-focus-minutes="50">50 min</button><button type="button" data-focus-minutes="5">5 min</button></div>
+            <div class="focus-controls"><button class="add-button" type="button" id="focusStartButton">Iniciar foco</button><button class="secondary-button" type="button" id="focusResetButton">Reiniciar</button></div>
+          </article>
+          <article class="widget-card utility-card weather-card" data-widget="weather" data-search="clima tempo temperatura previsão chuva umidade">
+            <div class="card-heading"><div class="card-kicker"><span class="kicker-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 1 1 .6-7.95A5.5 5.5 0 1 1 18 17.5H7Z"/><path d="m9 20-1 2m6-2-1 2m6-2-1 2"/></svg></span><span>CLIMA</span></div><button class="card-menu" type="button" data-menu="weather" aria-label="Configurar clima"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></div>
+            <div class="weather-summary" id="weatherSummary"><div class="weather-temperature">—°</div><div><strong>Consultando o clima...</strong><p>O último dado salvo aparecerá quando disponível.</p></div></div>
+            <div class="weather-details" id="weatherDetails"><span id="weatherCity">Manaus, AM</span><span id="weatherUpdated">Aguardando atualização</span></div>
+            <button class="text-action weather-configure" type="button" data-action="configure-weather">Alterar cidade <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+          </article>
+        </div>
+
+        <section class="pinned-strip" aria-label="Links fixados no início">
+          <div class="pinned-heading"><span>SEUS FIXADOS</span><button type="button" class="text-action compact-action" id="managePinnedButton">Gerenciar links <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button></div>
+          <div class="pinned-links" id="pinnedLinks"><p class="pinned-empty">Fixe seus sites favoritos para encontrá-los aqui.</p></div>
+        </section>
+      </section>
+
+      <section class="links-view" id="linksView" aria-labelledby="linksTitle" hidden>
+        <div class="page-heading links-page-heading">
+          <div><p class="eyebrow">SUA BIBLIOTECA PESSOAL</p><h1 id="linksTitle">Meus links<span class="heading-period">.</span></h1><p class="page-subtitle">Seus sites importantes, organizados do seu jeito.</p></div>
+          <div class="links-heading-actions"><button type="button" class="secondary-button" id="addCategoryButton"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Categoria</button><button type="button" class="add-button" id="addLinkButton"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Novo link</span></button></div>
+        </div>
+        <div class="links-toolbar">
+          <div class="category-filters" id="categoryFilters" aria-label="Filtrar links por categoria"></div>
+          <div class="backup-actions">
+            <button type="button" class="utility-button" id="exportBackupButton" title="Exportar backup em JSON"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg><span>Exportar</span></button>
+            <button type="button" class="utility-button" id="importBackupButton" title="Importar backup em JSON"><svg viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 17v3h16v-3"/></svg><span>Importar</span></button>
+            <button type="button" class="utility-button danger-utility" id="restoreDefaultsButton" title="Restaurar links padrão"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span>Restaurar padrão</span></button>
+            <input type="file" id="backupFileInput" accept="application/json,.json" hidden>
+          </div>
+        </div>
+        <p class="links-count" id="linksCount" aria-live="polite"></p>
+        <div class="links-grid" id="linksGrid"></div>
+      </section>
+
+      <section class="resource-view" id="feView" aria-labelledby="feTitle" hidden>
+        <div class="resource-page-heading">
+          <div><p class="eyebrow">FÉ • ESTUDO • REFLEXÃO</p><h1 id="feTitle">Fé e Bíblia<span class="heading-period">.</span></h1><p class="page-subtitle">Um espaço para estudar as Escrituras e acompanhar conteúdos que fortalecem sua caminhada.</p></div>
+          <span class="resource-count-pill amber-count" id="feCount">8 recursos</span>
+        </div>
+        <div class="resource-hero faith-hero">
+          <div class="resource-hero-copy"><span class="resource-kicker">PALAVRA • COMUNHÃO • CRESCIMENTO</span><h2>Faça espaço para o que alimenta a fé.</h2><p>Encontre em um só lugar recursos bíblicos, materiais de estudo e conteúdos adventistas.</p><button type="button" class="resource-hero-action" data-action="open-links">Organizar meus links <span aria-hidden="true">↗</span></button></div>
+          <div class="faith-hero-art" aria-hidden="true"><span class="faith-orbit orbit-a"></span><span class="faith-orbit orbit-b"></span><span class="faith-book-mark"><svg viewBox="0 0 48 48"><path d="M24 11v28M8 15c6-2 11-1 16 3 5-4 10-5 16-3v23c-6-2-11-1-16 3-5-4-10-5-16-3V15Z"/></svg></span></div>
+        </div>
+        <div class="resource-section-heading"><div><p class="eyebrow">SEUS RECURSOS</p><h2>Estudo e conteúdo</h2></div><span class="resource-section-note">Acesso rápido aos sites salvos</span></div>
+        <div class="resource-groups" id="feGrid"></div>
+      </section>
+
+      <section class="resource-view" id="gamesView" aria-labelledby="gamesTitle" hidden>
+        <div class="resource-page-heading">
+          <div><p class="eyebrow">GAMES • CULTURA • COMUNIDADE</p><h1 id="gamesTitle">Games<span class="heading-period">.</span></h1><p class="page-subtitle">Mapas, novidades, lojas e comunidades para acompanhar seu universo gamer.</p></div>
+          <span class="resource-count-pill magenta-count" id="gamesCount">10 recursos</span>
+        </div>
+        <div class="resource-hero games-hero">
+          <div class="resource-hero-copy"><span class="resource-kicker">CENTRAL GAMER</span><h2>Seu próximo destino começa aqui.</h2><p>Da exploração de Leonida às notícias do dia: deixe seus principais pontos de acesso sempre à mão.</p><a class="resource-hero-action" id="gtaMapShortcut" href="https://www.gtabase.com/pt/gta-6/mapa/" rel="noopener noreferrer">Explorar mapa de GTA VI <span aria-hidden="true">→</span></a></div>
+          <div class="games-hero-art" aria-hidden="true"><span class="games-vi">VI</span><span class="games-sun"></span><span class="games-grid-lines"></span></div>
+        </div>
+        <section class="boardgame-profile" aria-labelledby="boardgameProfileTitle">
+          <div class="boardgame-profile-copy">
+            <p class="eyebrow">ALÉM DOS VIDEOGAMES</p>
+            <h2 id="boardgameProfileTitle">Jogos de tabuleiro</h2>
+            <p>Também deixei reunidos os jogos que você mencionou. Use os atalhos para conhecer a comunidade e explorar o catálogo.</p>
+          </div>
+          <div class="boardgame-tags" aria-label="Jogos de tabuleiro de seu interesse">
+            <span class="boardgame-tag owned">Couple <small>tenho</small></span>
+            <span class="boardgame-tag owned">Saboteur <small>tenho</small></span>
+            <span class="boardgame-tag">Imagem &amp; Ação</span>
+            <span class="boardgame-tag">Perfil 8</span>
+          </div>
+        </section>
+        <div class="resource-section-heading"><div><p class="eyebrow">SEUS RECURSOS</p><h2>Explorar e acompanhar</h2></div><span class="resource-section-note">Atalhos organizados por assunto</span></div>
+        <div class="resource-groups" id="gamesGrid"></div>
+      </section>
+
+      <section class="resource-view" id="iasView" aria-labelledby="iasTitle" hidden>
+        <div class="resource-page-heading">
+          <div><p class="eyebrow">INTELIGÊNCIA • CRIATIVIDADE • PESQUISA</p><h1>Suas IAs<span class="heading-period">.</span></h1><p class="page-subtitle">Sua bancada de ferramentas: escolha favoritas, registre o que está testando e anote suas impressões.</p></div>
+          <button type="button" class="add-button resource-add-button" id="addAIButton"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Adicionar IA</button>
+        </div>
+        <div class="resource-hero ai-hero">
+          <div class="resource-hero-copy"><span class="resource-kicker">SUA BANCADA DE IA</span><h2>Experimente. Compare. Encontre suas favoritas.</h2><p>As etiquetas e anotações são suas, ficam salvas neste navegador e podem ser levadas no backup.</p></div>
+          <div class="ai-hero-art" aria-hidden="true"><span class="ai-orbit ai-orbit-one"></span><span class="ai-orbit ai-orbit-two"></span><span class="ai-core">✳</span></div>
+        </div>
+        <div class="ai-library-toolbar">
+          <div><p class="eyebrow">SUA BIBLIOTECA</p><h2>Ferramentas disponíveis</h2></div>
+          <label class="ai-status-filter"><span>Filtrar por etiqueta</span><select id="aiStatusFilter" class="drawer-input"><option value="all">Todas</option><option value="uso-sempre">Uso sempre</option><option value="testando">Testando</option><option value="descartada">Descartada</option><option value="none">Sem etiqueta</option></select></label>
+        </div>
+        <p class="resource-results-count" id="iasCount" aria-live="polite"></p>
+        <div class="ai-card-grid" id="iasGrid"></div>
+      </section>
+
+      <section class="tasks-view" id="tasksView" aria-labelledby="tasksTitle" hidden>
+        <div class="page-heading tasks-page-heading">
+          <div><p class="eyebrow">ORGANIZAÇÃO • CONSTÂNCIA • LEVEZA</p><h1 id="tasksTitle">Suas tarefas<span class="heading-period">.</span></h1><p class="page-subtitle">Organize o que importa, sem precisar guardar tudo na cabeça.</p></div>
+          <button type="button" class="add-button" id="addTaskPageButton"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Nova tarefa</button>
+        </div>
+        <div class="task-overview" id="taskOverview">
+          <article class="task-stat-card"><span class="task-stat-label">PARA HOJE</span><strong id="statToday">0</strong><small>tarefas programadas</small></article>
+          <article class="task-stat-card"><span class="task-stat-label">CONCLUÍDAS</span><strong id="statCompleted">0</strong><small>finalizadas hoje</small></article>
+          <article class="task-stat-card"><span class="task-stat-label">PENDENTES</span><strong id="statPending">0</strong><small>em aberto</small></article>
+          <article class="task-stat-card task-stat-progress"><div><span class="task-stat-label">SEU PROGRESSO</span><strong id="statProgress">0%</strong></div><div class="task-progress-bar"><span id="taskProgressFill"></span></div><small>do que você planejou para hoje</small></article>
+        </div>
+        <div class="tasks-toolbar">
+          <div class="task-filter-tabs" role="group" aria-label="Filtrar tarefas">
+            <button type="button" class="active" data-task-filter="today">Hoje</button>
+            <button type="button" data-task-filter="pending">Pendentes</button>
+            <button type="button" data-task-filter="completed">Concluídas</button>
+            <button type="button" data-task-filter="all">Todas</button>
+          </div>
+          <label class="task-category-filter"><span>Categoria</span><select id="taskCategoryFilter" class="drawer-input"><option value="all">Todas as categorias</option></select></label>
+        </div>
+        <div class="task-list" id="taskList" aria-live="polite"></div>
+        <div class="tasks-footer"><span>Suas tarefas ficam salvas neste navegador.</span><button type="button" class="utility-button" id="clearCompletedTasks">Limpar concluídas</button></div>
+      </section>
+
+      <section class="films-view" id="filmsView" aria-labelledby="filmsTitle" hidden>
+        <div class="page-heading films-page-heading">
+          <div><p class="eyebrow">ENTRETENIMENTO • DESCOBERTA • SUA LISTA</p><h1 id="filmsTitle">Filmes e séries<span class="heading-period">.</span></h1><p class="page-subtitle">Descubra onde assistir e mantenha sua próxima sessão organizada.</p></div>
+          <button type="button" class="add-button" id="addMediaButton"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Adicionar título</span></button>
+        </div>
+        <section class="film-services-section" aria-labelledby="filmServicesTitle">
+          <div class="resource-section-heading"><div><p class="eyebrow">SEUS SERVIÇOS</p><h2 id="filmServicesTitle">Onde assistir</h2></div><button type="button" class="text-action" data-action="open-links">Gerenciar plataformas <svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button></div>
+          <div class="film-service-groups" id="filmServiceGroups"></div>
+        </section>
+        <section class="media-library-section" aria-labelledby="mediaLibraryTitle">
+          <div class="resource-section-heading"><div><p class="eyebrow">SUA LISTA PESSOAL</p><h2 id="mediaLibraryTitle">Quero assistir</h2></div><span class="resource-section-note" id="mediaCount">0 títulos</span></div>
+          <div class="media-toolbar">
+            <label class="media-filter"><span>Status</span><select class="drawer-input" id="mediaStatusFilter"><option value="all">Todos</option><option value="want">Quero ver</option><option value="watching">Assistindo</option><option value="watched">Visto</option></select></label>
+            <label class="media-filter"><span>Tipo</span><select class="drawer-input" id="mediaTypeFilter"><option value="all">Filmes e séries</option><option value="movie">Filmes</option><option value="series">Séries</option></select></label>
+          </div>
+          <div class="media-list" id="mediaList" aria-live="polite"></div>
+        </section>
+        <p class="media-storage-note">Sua lista fica salva neste navegador e acompanha o backup JSON do AllForOne.</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Navegação móvel">
+    <a href="#inicio" class="mobile-nav-item active" data-nav="inicio"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg><span>Início</span></a>
+    <a href="#fe" class="mobile-nav-item" data-nav="fe"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 8v5a5 5 0 0 0 10 0V8M5 21h14"/></svg><span>Fé</span></a>
+    <a href="#games" class="mobile-nav-item" data-nav="games"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.8 5l-1 3.5a2 2 0 0 1-3.3 1l-2.2-2H8.7l-2.2 2a2 2 0 0 1-3.3-1L2.2 13A4 4 0 0 1 6 8Z"/><path d="M7 11v4m-2-2h4m7-1h.01M17 14h.01"/></svg><span>Games</span></a>
+    <a href="#tarefas" class="mobile-nav-item" data-nav="tarefas"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Tarefas</span></a>
+    <button class="mobile-nav-item" type="button" data-action="open-more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>Mais</span></button>
+  </nav>
+
+  <div class="popover-backdrop" id="popoverBackdrop" hidden></div>
+  <section class="theme-popover" id="themePopover" role="radiogroup" aria-label="Escolher aparência" hidden>
+    <div class="popover-title"><strong>Aparência</strong><span>Como prefere visualizar?</span></div>
+    <button type="button" class="theme-option" role="radio" data-theme-choice="light"><span class="theme-preview light-preview">☼</span><span>Claro</span><span class="theme-check"></span></button>
+    <button type="button" class="theme-option" role="radio" data-theme-choice="dark"><span class="theme-preview dark-preview">☾</span><span>Escuro</span><span class="theme-check"></span></button>
+    <button type="button" class="theme-option" role="radio" data-theme-choice="auto"><span class="theme-preview auto-preview">◐</span><span>Automático</span><span class="theme-check"></span></button>
+  </section>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawerTitle" aria-modal="true" role="dialog" hidden>
+    <div class="drawer-header"><div><p class="eyebrow">ALLFORONE</p><h2 id="drawerTitle">Adicionar ao seu espaço</h2></div><button class="icon-button close-drawer" id="closeDrawer" type="button" aria-label="Fechar painel"><svg viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div>
+    <p class="drawer-intro">Escolha o que deseja organizar ou abra uma das ferramentas do seu espaço.</p>
+    <div class="add-choices" id="addChoices">
+      <button type="button" class="add-choice" data-action="new-task"><span class="choice-icon green-bg"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span><strong>Nova tarefa</strong><small>Organize algo que precisa fazer.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="new-link"><span class="choice-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></svg></span><span><strong>Novo link</strong><small>Guarde um site para acessar depois.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="new-note"><span class="choice-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></svg></span><span><strong>Nota rápida</strong><small>Capture uma ideia antes que escape.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="open-links"><span class="choice-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></svg></span><span><strong>Meus links</strong><small>Organize seus sites e favoritos.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="open-films"><span class="choice-icon coral-bg"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></svg></span><span><strong>Filmes e séries</strong><small>Abra sua lista e seus serviços de streaming.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="open-ias"><span class="choice-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span><strong>Biblioteca de IAs</strong><small>Organize ferramentas, etiquetas e anotações.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+      <button type="button" class="add-choice" data-action="open-help"><span class="choice-icon violet-bg"><strong>?</strong></span><span><strong>Dúvidas e atalhos</strong><small>Consulte os comandos do AllForOne.</small></span><svg class="choice-arrow" viewBox="0 0 18 18"><path d="m6 3 6 6-6 6"/></svg></button>
+    </div>
+    <div class="drawer-note" id="drawerNote"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><p>Seus registros ficam neste navegador. Exporte um backup periodicamente para manter uma cópia segura.</p></div>
+    <div class="drawer-form-container" id="drawerFormContainer" hidden></div>
+  </aside>
+
+  <div class="help-overlay" id="helpOverlay" hidden>
+    <section class="help-dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="help-header"><div><p class="eyebrow">ALLFORONE • GUIA RÁPIDO</p><h2 id="helpTitle">Dúvidas e atalhos</h2><p>Comandos para navegar sem tirar as mãos do teclado.</p></div><button class="icon-button" id="closeHelpButton" type="button" aria-label="Fechar ajuda">×</button></div>
+      <div class="help-section"><h3>Atalhos de teclado</h3><div class="shortcut-list">
+        <div><span>Buscar nesta página</span><kbd>/</kbd></div>
+        <div><span>Abrir paleta de comandos</span><kbd>Ctrl + K</kbd></div>
+        <div><span>Mostrar / recolher menu lateral</span><kbd>B</kbd></div>
+        <div><span>Abrir esta central de dúvidas</span><kbd>?</kbd></div>
+        <div><span>Ir para Meus links</span><kbd>L</kbd></div>
+        <div><span>Abrir Fé e Bíblia</span><kbd>F</kbd></div>
+        <div><span>Abrir Games</span><kbd>G</kbd></div>
+        <div><span>Abrir biblioteca de IAs</span><kbd>I</kbd></div>
+        <div><span>Abrir Filmes e séries</span><kbd>M</kbd></div>
+        <div><span>Nova tarefa (Início/Tarefas) / novo link (Meus links)</span><kbd>N</kbd></div>
+        <div><span>Alternar tema claro, escuro e automático</span><kbd>T</kbd></div>
+        <div><span>Iniciar / pausar timer de foco (Início)</span><kbd>P</kbd></div>
+        <div><span>Fechar painel ou janela aberta</span><kbd>Esc</kbd></div>
+      </div></div>
+      <div class="help-section help-faq"><h3>Dúvidas rápidas</h3>
+        <details><summary>Como personalizar os widgets?</summary><p>Use o botão de ajustes no topo do Início para ativar, desativar e reordenar cartões. Você pode arrastar os itens ou usar as setas.</p></details>
+        <details><summary>Como abrir e fechar o menu lateral?</summary><p>Pressione <kbd>B</kbd> ou use o botão “Recolher menu” no rodapé da barra. No celular, a navegação fica na parte inferior.</p></details>
+        <details><summary>Minhas tarefas, notas e leituras ficam salvas?</summary><p>Sim. Elas ficam salvas neste navegador. Exporte um backup na página Meus links para incluir também as tarefas, a nota rápida, o progresso de leitura e suas preferências.</p></details>
+        <details><summary>Meus links ficam salvos?</summary><p>Sim. Links, categorias, favoritos e ordem ficam salvos neste navegador. Use Exportar para guardar uma cópia em JSON.</p></details>
+        <details><summary>Como encontro um link rapidamente?</summary><p>Abra a paleta com <kbd>Ctrl + K</kbd> e digite o nome do site. Ela procura nas ações e nos links salvos; se não encontrar nada, oferece pesquisar no Google ou na Amazon.</p></details>
+        <details><summary>Como abrir um link na mesma aba ou em outra?</summary><p>O clique normal abre o site na mesma aba. Use <kbd>Ctrl</kbd> + clique (ou <kbd>Cmd</kbd> + clique no Mac) para abrir em uma nova aba. O clique com o botão do meio também funciona conforme o navegador.</p></details>
+        <details><summary>Os atalhos funcionam enquanto digito?</summary><p>Não. Para evitar interferência, os atalhos gerais ficam suspensos enquanto você escreve em campos de texto.</p></details>
+      </div>
+      <div class="help-footer"><span>Os atalhos funcionam quando nenhum campo de texto está em edição.</span><button type="button" class="add-button" id="helpDoneButton">Entendi</button></div>
+    </section>
+  </div>
+
+  <div class="command-overlay" id="commandOverlay" hidden>
+    <div class="command-dialog" role="dialog" aria-modal="true" aria-labelledby="commandTitle">
+      <div class="command-search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="commandInput" type="text" placeholder="O que você quer fazer?" autocomplete="off"><kbd>ESC</kbd></div>
+      <p class="command-label" id="commandTitle">AÇÕES RÁPIDAS</p>
+      <button class="command-item" type="button" data-command="home"><span class="command-item-icon violet-bg"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></span><span>Ir para início</span><kbd>↵</kbd></button>
+      <button class="command-item" type="button" data-command="task"><span class="command-item-icon green-bg"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span>Nova tarefa</span><kbd>N</kbd></button>
+      <button class="command-item" type="button" data-command="theme"><span class="command-item-icon blue-bg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2"/></svg></span><span>Alterar aparência</span><kbd>T</kbd></button>
+      <button class="command-item" type="button" data-command="add"><span class="command-item-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span>Adicionar ao espaço</span><kbd>+</kbd></button>
+      <button class="command-item" type="button" data-command="links"><span class="command-item-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></svg></span><span>Abrir meus links</span><kbd>L</kbd></button>
+      <button class="command-item" type="button" data-command="faith"><span class="command-item-icon amber-bg"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 8v5a5 5 0 0 0 10 0V8M5 21h14"/></svg></span><span>Abrir Fé e Bíblia</span><kbd>F</kbd></button>
+      <button class="command-item" type="button" data-command="games"><span class="command-item-icon magenta-bg"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.8 5l-1 3.5a2 2 0 0 1-3.3 1l-2.2-2H8.7l-2.2 2a2 2 0 0 1-3.3-1L2.2 13A4 4 0 0 1 6 8Z"/><path d="M7 11v4m-2-2h4m7-1h.01M17 14h.01"/></svg></span><span>Abrir Games</span><kbd>G</kbd></button>
+      <button class="command-item" type="button" data-command="ias"><span class="command-item-icon blue-bg"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>Abrir biblioteca de IAs</span><kbd>I</kbd></button>
+      <button class="command-item" type="button" data-command="films"><span class="command-item-icon coral-bg"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></svg></span><span>Abrir Filmes e séries</span><kbd>M</kbd></button>
+      <button class="command-item" type="button" data-command="help"><span class="command-item-icon violet-bg"><strong>?</strong></span><span>Dúvidas e atalhos</span><kbd>?</kbd></button>
+      <p class="command-label command-link-label" id="commandLinkLabel" hidden>LINKS SALVOS</p>
+      <div id="commandLinkResults"></div>
+      <a class="command-item command-google-fallback" id="commandGoogleFallback" href="https://www.google.com" rel="noopener noreferrer" hidden><span class="command-item-icon google-search-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span><span id="commandGoogleLabel">Pesquisar no Google</span><kbd>↵</kbd></a>
+      <a class="command-item command-amazon-fallback" id="commandAmazonFallback" href="https://www.amazon.com.br" rel="noopener noreferrer" hidden><span class="command-item-icon amazon-search-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span><span id="commandAmazonLabel">Pesquisar na Amazon</span><kbd>↵</kbd></a>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script src="app.js" defer></script>
+  <script src="stage4.js" defer></script>
+  <script src="stage5.js" defer></script>
+</body>
+</html>
